@@ -1,0 +1,6 @@
+pytest
+pytest-bdd
+pytest-bdd-report
+selenium
+allure-pytest-bdd
+allure-python-commons
